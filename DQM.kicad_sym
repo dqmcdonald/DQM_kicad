@@ -8794,7 +8794,7 @@
 			(pin bidirectional line
 				(at -12.7 29.21 0)
 				(length 5.08)
-				(name "LABus0"
+				(name "LABus7"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -8812,7 +8812,7 @@
 			(pin bidirectional line
 				(at -12.7 25.4 0)
 				(length 5.08)
-				(name "LABus1"
+				(name "LABus6"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -8830,7 +8830,7 @@
 			(pin bidirectional line
 				(at -12.7 21.59 0)
 				(length 5.08)
-				(name "LABus2"
+				(name "LABus5"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -8848,7 +8848,7 @@
 			(pin bidirectional line
 				(at -12.7 17.78 0)
 				(length 5.08)
-				(name "LABus3"
+				(name "LABus4"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -8866,7 +8866,7 @@
 			(pin bidirectional line
 				(at -12.7 13.97 0)
 				(length 5.08)
-				(name "LABus4"
+				(name "LABus3"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -8884,7 +8884,7 @@
 			(pin bidirectional line
 				(at -12.7 10.16 0)
 				(length 5.08)
-				(name "LABus5"
+				(name "LABus2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -8902,7 +8902,7 @@
 			(pin bidirectional line
 				(at -12.7 6.35 0)
 				(length 5.08)
-				(name "LABus6"
+				(name "LABus1"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -8920,7 +8920,7 @@
 			(pin bidirectional line
 				(at -12.7 2.54 0)
 				(length 5.08)
-				(name "LABus7"
+				(name "LABus0"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -8938,7 +8938,7 @@
 			(pin bidirectional line
 				(at -12.7 -1.27 0)
 				(length 5.08)
-				(name "LBBus0"
+				(name "LBBus7"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -8956,7 +8956,7 @@
 			(pin bidirectional line
 				(at -12.7 -5.08 0)
 				(length 5.08)
-				(name "LBBus1"
+				(name "LBBus6"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -8974,7 +8974,7 @@
 			(pin bidirectional line
 				(at -12.7 -8.89 0)
 				(length 5.08)
-				(name "LBBus2"
+				(name "LBBus5"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -8992,7 +8992,7 @@
 			(pin bidirectional line
 				(at -12.7 -12.7 0)
 				(length 5.08)
-				(name "LBBus3"
+				(name "LBBus4"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -9010,7 +9010,7 @@
 			(pin bidirectional line
 				(at -12.7 -16.51 0)
 				(length 5.08)
-				(name "LBBus4"
+				(name "LBBus3"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -9028,7 +9028,7 @@
 			(pin bidirectional line
 				(at -12.7 -20.32 0)
 				(length 5.08)
-				(name "LBBus5"
+				(name "LBBus2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -9046,7 +9046,7 @@
 			(pin bidirectional line
 				(at -12.7 -24.13 0)
 				(length 5.08)
-				(name "LBBus6"
+				(name "LBBus1"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -9064,7 +9064,7 @@
 			(pin bidirectional line
 				(at -12.7 -27.94 0)
 				(length 5.08)
-				(name "LBBus7"
+				(name "LBBus0"
 					(effects
 						(font
 							(size 1.27 1.27)
